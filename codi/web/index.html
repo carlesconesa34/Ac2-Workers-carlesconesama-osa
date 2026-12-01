@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Workers - primers</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+    canvas { border: 1px solid #999; border-radius: 4px; display: block; width: 100%; }
+    .fila { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; margin: 1rem 0; }
+    button { padding: .5rem 1rem; font-size: 1rem; cursor: pointer; }
+    #fps { font-variant-numeric: tabular-nums; }
+    #registre { background: #f4f4f4; padding: 1rem; border-radius: 4px; min-height: 6rem; white-space: pre-wrap; font-family: monospace; }
+  </style>
+</head>
+<body>
+  <h1>Web Workers</h1>
+  <p>La pilota es mou amb <code>requestAnimationFrame</code> al fil principal. Si el fil principal es bloqueja, la pilota s'atura.</p>
+
+  <canvas id="canvas" width="680" height="120"></canvas>
+  <p>Fotogrames per segon: <strong id="fps">-</strong></p>
+
+  <div class="fila">
+    <label>Límit: <input id="limit" type="number" value="10000000" step="1000000"></label>
+    <label>Prova d'escriure aquí mentre calcula: <input type="text"></label>
+  </div>
+
+  <div class="fila">
+    <button id="btn-principal">Calcula al fil principal</button>
+    <button id="btn-1">Calcula amb 1 worker</button>
+    <button id="btn-n">Calcula amb N workers</button>
+    <label>N = <input id="n" type="number" min="1" style="width: 4rem"></label>
+  </div>
+
+  <div id="registre"></div>
+
+  <script src="primers.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
