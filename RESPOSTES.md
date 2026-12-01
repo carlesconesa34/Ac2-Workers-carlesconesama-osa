@@ -4,11 +4,24 @@
 
 ## Exercici 1
 
-**1.1** Nombre de nuclis lògics:
+**1.1** Nombre de nuclis lògics: 8 (ordinador de l'institut)
 
-**1.2** Límit utilitzat: ____________  Temps seqüencial: ________ ms
+**1.2** Límit utilitzat: 10.000.000 Temps seqüencial: 664579 ms
 
-**1.3** Ús de CPU observat:
+```
+a251158cc@i13:~/Serveis/RA2/Ac2-Workers-carlesconesama-osa/codi$ node 01-sequencial.js
+Comptant primers menors que 10.000.000 amb 1 fil...
+Resultat: 664579 primers
+Temps:    2312 ms
+a251158cc@i13:~/Serveis/RA2/Ac2-Workers-carlesconesama-osa/codi$ 
+
+```
+
+**1.3** Ús de CPU observat: En el meu cas, l´us de la CPU és del 58.05%.
+
+![Exercici 1.3](./images/Ex1_apartat3.png)
+
+
 
 ## Exercici 2
 
