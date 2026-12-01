@@ -6,6 +6,8 @@
 
 **1.1** Nombre de nuclis lògics: 8 (ordinador de l'institut)
 
+![Exercici 1.1](./images/Ex1_apartat1.png)
+
 **1.2** Límit utilitzat: 10.000.000 Temps seqüencial: 664579 ms
 
 ```
